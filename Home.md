@@ -11,7 +11,7 @@ Generar un cambio estructural para que mujeres, niñas y cuerpos feminizados est
 - Generar incidencias a partir de la información recopilada. 
 
 ## Misión: 
-Herramienta para generar incidencia politicA. 
+Herramienta para generar incidencia politica. 
 
 ## Contexto 
 Vivas Nos Queremos es una plataforma que agrupa a colectivos feministas de todos el país, sobre todo de Quito, que luchan contra la violencia feminicida y todos los tipos de violencia machista. 
@@ -28,4 +28,9 @@ Para junio del 2018 ser una fuente confiable de datos para argumentar con 10000 
 Tener al menos 3/4 de mujeres dentro del equipo total, involucradas en la construcción del producto a lo largo de su ciclo de vida. Teniendo un empoderamiento tecnológico de las participantes en la construcción de la plataforma y autonomía. 
 
 Se van a cargar los casos desde 2013. 
-
+Queremos reunir datos revelantes y mostrarlos de una manera fácil de digerir. 
+Tener los datos de una forma rápida y escalable. 
+Mantener la memoria de las víctimas. 
+Rescatar números de asesinatos de mujeres trans. 
+Vicibilización de la info  por región. 
+Generar conciencia de que pasa a todas las mujeres. 
