@@ -27,4 +27,5 @@ Sensibilizar que la vida de las mujeres importa.
 Para junio del 2018 ser una fuente confiable de datos para argumentar con 10000 visitas únicas. 
 Tener al menos 3/4 de mujeres dentro del equipo total, involucradas en la construcción del producto a lo largo de su ciclo de vida. Teniendo un empoderamiento tecnológico de las participantes en la construcción de la plataforma y autonomía. 
 
+Se van a cargar los casos desde 2013. 
 
