@@ -23,5 +23,8 @@ El femicidio es el asesinato de una mujer por el hecho de ser mujer, es decir su
 El feminicidio, es el asesinato de una mujer por el hecho de ser mujer en una sociedad donde el Estado y la sociedad son complices de mantener la impunidad frente a estas violencias extremas. Este término se utiliza para explicar de mejor manera que los asesinatos de las mujeres no son hechos aislados.
 
 ## Sobre la herramienta: 
+Sensibilizar que la vida de las mujeres importa. 
+Para junio del 2018 ser una fuente confiable de datos para argumentar con 10000 visitas únicas. 
+Tener al menos 3/4 de mujeres dentro del equipo total, involucradas en la construcción del producto a lo largo de su ciclo de vida. Teniendo un empoderamiento tecnológico de las participantes en la construcción de la plataforma y autonomía. 
 
 
