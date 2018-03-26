@@ -32,5 +32,5 @@ Queremos reunir datos revelantes y mostrarlos de una manera fácil de digerir.
 Tener los datos de una forma rápida y escalable. 
 Mantener la memoria de las víctimas. 
 Rescatar números de asesinatos de mujeres trans. 
-Vicibilización de la info  por región. 
+Visibilización de la información  por región. 
 Generar conciencia de que pasa a todas las mujeres. 
